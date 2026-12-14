@@ -7,7 +7,7 @@ Os diálogos, menus, legendas e imagens com texto estão em português, e a trad
 Já dá para jogar em português **Kingdom Hearts Final Mix**, **Re:Chain of Memories** e **Kingdom Hearts II Final Mix**,
 e assistir aos filmes **358/2 Days** e **Re:coded**, todos da coleção *Kingdom Hearts HD 1.5+2.5 ReMIX*.
 
-**[⬇ Baixar o launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.0)** ·
+**[⬇ Baixar o launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.1)** ·
 [Versões da tradução](https://github.com/EliadeSantos/kingdom-ptbr/releases) ·
 [Progresso ao vivo](https://claude.ai/artifact/5siJQjyoZg2iYKrPpaufho) ·
 [Relatar um erro](https://github.com/EliadeSantos/kingdom-ptbr/issues)
@@ -36,8 +36,8 @@ O painel de [progresso ao vivo](https://claude.ai/artifact/5siJQjyoZg2iYKrPpaufh
 **Antes de começar:** você precisa ter a coleção *Kingdom Hearts HD 1.5+2.5 ReMIX* original (**Steam** ou **Epic Games**)
 instalada no PC, com o jogo em **inglês** (a tradução substitui os textos em inglês).
 
-1. Baixe o launcher na [página de download](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.0)
-   e abra o arquivo `.exe`. Ele é portátil: não precisa instalar.
+1. Baixe o instalador na [página de download](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.1)
+   e rode o arquivo `.exe`. Ele instala só para o seu usuário, sem pedir administrador, e cria um atalho no menu Iniciar.
 2. Em **Configurações → Jogos e pastas**, clique em **Alterar** e selecione a pasta onde a coleção está instalada.
 3. Com o jogo fechado, escolha o título e clique em **Aplicar tradução**.
 4. Clique em **Jogar**. O launcher abre direto o jogo escolhido.
@@ -49,6 +49,7 @@ O launcher avisa quando sai uma versão nova da tradução. Para procurar na hor
 
 Com o jogo fechado, abra o menu de opções do título e escolha **Remover tradução**. Antes de aplicar a tradução,
 o launcher guarda uma cópia de segurança dos arquivos originais, e é essa cópia que ele restaura.
+As cópias ficam em `%LOCALAPPDATA%\Kingdom PT-BR\dados` e continuam lá mesmo se você desinstalar o launcher.
 O menu da coleção se aplica e remove em **Configurações → Jogos e pastas**.
 
 ## Perguntas frequentes
@@ -61,7 +62,7 @@ os pacotes trazem só os textos e imagens que a tradução modificou.
 Sim. Os arquivos do jogo são os mesmos nas duas lojas; basta apontar no launcher a pasta onde a coleção está instalada.
 
 **O Windows avisou que o aplicativo é desconhecido. É seguro?**
-O aviso aparece porque o launcher ainda não tem assinatura digital, que é paga. Para abrir, clique em
+O aviso aparece porque o launcher ainda não tem assinatura digital, que é paga. Para instalar, clique em
 **Mais informações → Executar assim mesmo**.
 
 **Meus jogos salvos continuam funcionando?**
