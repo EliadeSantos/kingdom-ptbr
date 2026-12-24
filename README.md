@@ -1,105 +1,118 @@
 # Kingdom PT-BR
 
-Tradução de fã de **Kingdom Hearts** para o português do Brasil, para a versão de PC (Steam e Epic Games).
-Os diálogos, menus, legendas e imagens com texto estão em português, e a tradução é aplicada pelo launcher
-**Kingdom PT-BR**, que instala, remove e atualiza a tradução com poucos cliques.
+**A série Kingdom Hearts em português do Brasil, no PC.**
 
-Já dá para jogar em português **Kingdom Hearts Final Mix**, **Re:Chain of Memories** e **Kingdom Hearts II Final Mix**,
-e assistir aos filmes **358/2 Days** e **Re:coded**, todos da coleção *Kingdom Hearts HD 1.5+2.5 ReMIX*.
+Tradução de fã, gratuita, para as versões de PC (Steam e Epic Games): diálogos, menus, legendas das cenas, tutoriais
+e imagens com texto. São mais de 50 mil textos traduzidos, com os mesmos nomes e termos do primeiro ao último jogo.
+Quem instala tudo é o launcher **Kingdom PT-BR**: você escolhe o jogo, clica em **Aplicar tradução** e joga. Para
+voltar ao inglês, basta outro clique.
 
-**[⬇ Baixar o launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.1)** ·
+**[⬇ Baixar o launcher (0.1.4)](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.4)** ·
 [Versões da tradução](https://github.com/EliadeSantos/kingdom-ptbr/releases) ·
-[Progresso ao vivo](https://claude.ai/artifact/5siJQjyoZg2iYKrPpaufho) ·
 [Relatar um erro](https://github.com/EliadeSantos/kingdom-ptbr/issues)
 
-## O que já está traduzido
+![Biblioteca do launcher Kingdom PT-BR, com os jogos da série e a situação da tradução de cada um](imagens/biblioteca.png)
 
-| Título | Coleção | Estado |
-| --- | --- | --- |
-| Kingdom Hearts Final Mix | HD 1.5+2.5 ReMIX | ✅ Traduzido e revisado |
-| Re:Chain of Memories | HD 1.5+2.5 ReMIX | ✅ Traduzido e revisado |
-| 358/2 Days (filme) | HD 1.5+2.5 ReMIX | ✅ Traduzido e revisado |
-| Kingdom Hearts II Final Mix | HD 1.5+2.5 ReMIX | ✅ Textos traduzidos e revisados · imagens com texto em andamento |
-| Birth by Sleep Final Mix | HD 1.5+2.5 ReMIX | 🔄 Em tradução |
-| Re:coded (filme) | HD 1.5+2.5 ReMIX | ✅ Traduzido e revisado |
-| Menu da coleção (configurações) | HD 1.5+2.5 ReMIX | ✅ Traduzido |
-| Dream Drop Distance HD | HD 2.8 Final Chapter Prologue | ⏳ Planejado |
-| χ Back Cover (filme) | HD 2.8 Final Chapter Prologue | ⏳ Planejado |
-| 0.2 Birth by Sleep – A fragmentary passage | HD 2.8 Final Chapter Prologue | ⏳ Planejado |
-| Kingdom Hearts III + Re Mind | Kingdom Hearts III | ⏳ Planejado |
+## O que já está em português
 
-A tradução segue a ordem de lançamento dos jogos, que é a ordem recomendada para quem joga pela primeira vez.
-O painel de [progresso ao vivo](https://claude.ai/artifact/5siJQjyoZg2iYKrPpaufho) mostra os números de cada título.
+Na ordem de lançamento, que é a recomendada para quem joga pela primeira vez:
+
+| # | Título | Coleção | Versão | Situação |
+| --- | --- | --- | --- | --- |
+| 1 | Kingdom Hearts Final Mix | HD 1.5+2.5 ReMIX | v0.4 | ✅ Traduzido, revisado e jogado até o fim |
+| 2 | Re:Chain of Memories | HD 1.5+2.5 ReMIX | v0.3 | ✅ Traduzido, revisado e jogado até o fim |
+| 3 | 358/2 Days (filme) | HD 1.5+2.5 ReMIX | v0.3 | ✅ Traduzido, revisado e assistido até o fim |
+| 4 | Kingdom Hearts II Final Mix | HD 1.5+2.5 ReMIX | v0.5 | 🎮 Traduzido e revisado · em teste no jogo |
+| 5 | Birth by Sleep Final Mix | HD 1.5+2.5 ReMIX | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
+| 6 | Re:coded (filme) | HD 1.5+2.5 ReMIX | v0.3 | 🎮 Traduzido e revisado · em teste |
+| 7 | Dream Drop Distance HD | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
+| 8 | χ Back Cover (filme) | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar |
+| 9 | 0.2 Birth by Sleep – A fragmentary passage | HD 2.8 Final Chapter Prologue | v0.1 | 🎮 Traduzido e revisado · em teste no jogo |
+| 10 | Kingdom Hearts III + Re Mind | Kingdom Hearts III | em breve | 🔄 Textos traduzidos · em revisão |
+
+Também estão traduzidos o **Cinema** do primeiro Kingdom Hearts e os **menus de configurações** das duas coletâneas.
+Eles são aplicados em **Configurações → Jogos e pastas**.
+
+**O que quer dizer 🧪?** A tradução está completa e foi revisada, mas ainda não foi jogada do começo ao fim. Pode haver
+um texto fora do lugar ou uma linha que não coube na caixa. Se você encontrar algo assim,
+[conte para a gente](https://github.com/EliadeSantos/kingdom-ptbr/issues).
 
 ## Como instalar
 
-**Antes de começar:** você precisa ter a coleção *Kingdom Hearts HD 1.5+2.5 ReMIX* original (**Steam** ou **Epic Games**)
-instalada no PC, com o jogo em **inglês** (a tradução substitui os textos em inglês).
+**Antes de começar:** você precisa ter o jogo original no PC (**Steam** ou **Epic Games**), com o idioma em **inglês**.
+A tradução entra no lugar dos textos em inglês.
 
-1. Baixe o instalador na [página de download](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.1)
-   e rode o arquivo `.exe`. Ele instala só para o seu usuário, sem pedir administrador, e cria um atalho no menu Iniciar.
-2. Em **Configurações → Jogos e pastas**, clique em **Alterar** e selecione a pasta onde a coleção está instalada.
-3. Com o jogo fechado, escolha o título e clique em **Aplicar tradução**.
-4. Clique em **Jogar**. O launcher abre direto o jogo escolhido.
+1. Baixe o instalador na [página do launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.4)
+   e abra o arquivo `.exe`. Ele instala só para o seu usuário, sem pedir administrador.
+2. O launcher procura as coletâneas na Steam e na Epic Games. Se a sua não aparecer, clique em
+   **Indicar onde está instalado** e selecione o executável da coletânea.
+3. Os títulos mais novos são baixados pelo próprio launcher, em **Configurações → Procurar atualização**.
+4. Com o jogo fechado, abra a página do título e clique em **Aplicar tradução**.
+5. Clique em **Jogar em português**. O menu da coletânea se abre, e é por lá que você escolhe o jogo ou filme.
 
-O launcher avisa quando sai uma versão nova da tradução. Para procurar na hora, use
-**Configurações → Procurar atualização**.
+**Já usa uma versão antiga do launcher?** Feche-a e instale a nova por cima. Suas configurações, as traduções
+aplicadas e as cópias de segurança continuam valendo.
 
-### Como desfazer
+### Como voltar ao inglês
 
-Com o jogo fechado, abra o menu de opções do título e escolha **Remover tradução**. Antes de aplicar a tradução,
-o launcher guarda uma cópia de segurança dos arquivos originais, e é essa cópia que ele restaura.
-As cópias ficam em `%LOCALAPPDATA%\Kingdom PT-BR\dados` e continuam lá mesmo se você desinstalar o launcher.
-O menu da coleção se aplica e remove em **Configurações → Jogos e pastas**.
+Com o jogo fechado, abra o menu **...** na página do título e escolha **Remover tradução**. Antes de aplicar a tradução,
+o launcher guarda uma cópia dos arquivos originais, e é ela que ele devolve. As cópias ficam em
+`%LOCALAPPDATA%\Kingdom PT-BR\dados` e continuam lá mesmo se você desinstalar o launcher.
 
 ## Perguntas frequentes
 
 **Preciso ter o jogo original?**
-Sim. A tradução funciona sobre a coleção original, comprada na Steam ou na Epic Games. Este projeto não distribui o jogo nem seus arquivos:
-os pacotes trazem só os textos e imagens que a tradução modificou.
+Sim. A tradução funciona sobre a sua cópia do jogo. Este projeto não distribui o jogo nem os arquivos dele.
 
 **Funciona na versão da Epic Games?**
-Sim. Os arquivos do jogo são os mesmos nas duas lojas; basta apontar no launcher a pasta onde a coleção está instalada.
+Sim. Os arquivos do jogo são os mesmos nas duas lojas.
 
-**O Windows avisou que o aplicativo é desconhecido. É seguro?**
+**O Windows avisou que o aplicativo é desconhecido. O que é isso?**
 O aviso aparece porque o launcher ainda não tem assinatura digital, que é paga. Para instalar, clique em
 **Mais informações → Executar assim mesmo**.
 
 **Meus jogos salvos continuam funcionando?**
-Sim. A tradução muda só os textos e imagens, não os arquivos de save. Dá para aplicar ou remover a tradução no meio
-de um jogo.
+Sim. A tradução muda só textos e imagens, não os arquivos de save. Dá para aplicar ou remover no meio de um jogo.
 
 **O jogo foi atualizado pela loja e a tradução sumiu. E agora?**
-Abra o launcher e aplique a tradução de novo. Se o launcher não reconhecer a nova versão do jogo, relate nas
+Abra o launcher e aplique a tradução de novo. Se ele não reconhecer a nova versão do jogo, avise nas
 [Issues](https://github.com/EliadeSantos/kingdom-ptbr/issues).
 
-**Por que alguns nomes de golpes, magias ou lugares ficaram em inglês, ou com um nome diferente do que eu conhecia?**
-Os nomes da Disney seguem os nomes oficiais usados no Brasil (Pateta, Pato Donald...). Para os termos da série, o
-projeto segue um glossário fixo, para que o mesmo termo tenha o mesmo nome em todos os jogos.
+**As vozes também são traduzidas?**
+Não. O áudio continua em inglês, com as legendas em português.
+
+**Por que alguns nomes ficaram em inglês, ou diferentes do que eu conhecia?**
+Os personagens da Disney usam os nomes brasileiros (Pateta, Pato Donald, Malévola). Os termos da série seguem um
+glossário único, para que a mesma coisa tenha o mesmo nome em todos os jogos. Alguns ficam no original de propósito,
+como Keyblade, Heartless e Nobody.
+
+**Quando sai o Kingdom Hearts III?**
+Os textos do jogo e do Re Mind já foram traduzidos e estão em revisão. Ainda faltam as imagens com texto e o suporte
+no launcher. Não há data marcada.
 
 ## Encontrou um erro?
 
 Abra uma [Issue](https://github.com/EliadeSantos/kingdom-ptbr/issues) com:
 - o **jogo** e o **lugar** onde o erro aparece (mundo, cena, menu);
 - um **print** da tela, se possível;
-- o que está escrito e o que você acha que deveria estar escrito.
+- o que está escrito e o que você acha que deveria estar.
 
-Erros de digitação, frases que soam estranhas e textos que passam da caixa são todos bem-vindos.
+Erros de digitação, frases estranhas e textos que passam da caixa: tudo ajuda.
 
 ## Créditos
 
 - **Tradução:** projeto de fã, feito com auxílio de inteligência artificial (Claude, da Anthropic, e Codex, da OpenAI),
-  com revisão e decisões do responsável pelo projeto.
-- **Ferramentas:** [OpenKH](https://openkh.dev), usado para extrair e remontar os arquivos dos jogos.
+  com testes, revisão e decisões do responsável pelo projeto.
+- **Ferramentas:** [OpenKH](https://openkh.dev), usado para extrair e remontar arquivos dos jogos.
 
 ## Uso e direitos
 
-Projeto **não oficial** e **sem fins lucrativos**, sem afiliação com a Square Enix ou a Disney.
+Projeto **não oficial** e **sem fins lucrativos**, sem ligação com a Square Enix ou a Disney.
 *Kingdom Hearts* © Disney. Desenvolvido pela Square Enix.
 
-A tradução é gratuita. Você pode compartilhar o link deste repositório à vontade; ao redistribuir os pacotes,
-mantenha os créditos e não cobre por eles.
+A tradução é gratuita. Compartilhe o link deste repositório à vontade; se redistribuir os pacotes, mantenha os
+créditos e não cobre por eles.
 
-Os pacotes não contêm o jogo nem arquivos originais dele: só os textos e imagens alterados pela tradução, que
-só funcionam sobre uma cópia original do jogo. Se você representa um detentor dos direitos e quer que algo seja
-retirado, abra uma [Issue](https://github.com/EliadeSantos/kingdom-ptbr/issues) e o conteúdo será removido.
+Os pacotes não contêm o jogo: só os textos e imagens alterados pela tradução, que não servem para nada sem uma cópia
+original. Se você representa um detentor dos direitos e quer que algo seja retirado, abra uma
+[Issue](https://github.com/EliadeSantos/kingdom-ptbr/issues), e o conteúdo será removido.
