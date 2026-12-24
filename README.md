@@ -3,11 +3,11 @@
 **A série Kingdom Hearts em português do Brasil, no PC.**
 
 Tradução de fã, gratuita, para as versões de PC (Steam e Epic Games): diálogos, menus, legendas das cenas, tutoriais
-e imagens com texto. São mais de 50 mil textos traduzidos, com os mesmos nomes e termos do primeiro ao último jogo.
+e imagens com texto. São mais de 70 mil textos traduzidos, com os mesmos nomes e termos do primeiro ao último jogo.
 Quem instala tudo é o launcher **Kingdom PT-BR**: você escolhe o jogo, clica em **Aplicar tradução** e joga. Para
 voltar ao inglês, basta outro clique.
 
-**[⬇ Baixar o launcher (0.1.4)](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.4)** ·
+**[⬇ Baixar o launcher (0.1.5)](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.5)** ·
 [Versões da tradução](https://github.com/EliadeSantos/kingdom-ptbr/releases) ·
 [Relatar um erro](https://github.com/EliadeSantos/kingdom-ptbr/issues)
 
@@ -28,7 +28,7 @@ Na ordem de lançamento, que é a recomendada para quem joga pela primeira vez:
 | 7 | Dream Drop Distance HD | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
 | 8 | χ Back Cover (filme) | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar |
 | 9 | 0.2 Birth by Sleep – A fragmentary passage | HD 2.8 Final Chapter Prologue | v0.1 | 🎮 Traduzido e revisado · em teste no jogo |
-| 10 | Kingdom Hearts III + Re Mind | Kingdom Hearts III | em breve | 🔄 Textos traduzidos · em revisão |
+| 10 | Kingdom Hearts III + Re Mind | Kingdom Hearts III | v0.1 | 🧪 Traduzido e revisado · em teste no jogo |
 
 Também estão traduzidos o **Cinema** do primeiro Kingdom Hearts e os **menus de configurações** das duas coletâneas.
 Eles são aplicados em **Configurações → Jogos e pastas**.
@@ -42,22 +42,26 @@ um texto fora do lugar ou uma linha que não coube na caixa. Se você encontrar 
 **Antes de começar:** você precisa ter o jogo original no PC (**Steam** ou **Epic Games**), com o idioma em **inglês**.
 A tradução entra no lugar dos textos em inglês.
 
-1. Baixe o instalador na [página do launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.4)
+1. Baixe o instalador na [página do launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.1.5)
    e abra o arquivo `.exe`. Ele instala só para o seu usuário, sem pedir administrador.
-2. O launcher procura as coletâneas na Steam e na Epic Games. Se a sua não aparecer, clique em
-   **Indicar onde está instalado** e selecione o executável da coletânea.
-3. Os títulos mais novos são baixados pelo próprio launcher, em **Configurações → Procurar atualização**.
+2. O launcher procura os jogos na Steam e na Epic Games. Se o seu não aparecer, clique em
+   **Indicar onde está instalado** e selecione o executável da coletânea ou do Kingdom Hearts III.
+3. Os títulos mais novos são baixados pelo próprio launcher. Se a página do título avisar que há uma versão disponível,
+   clique em **Baixar**. O mesmo botão aparece em **Configurações → Jogos e pastas**, depois de **Procurar atualização**.
 4. Com o jogo fechado, abra a página do título e clique em **Aplicar tradução**.
-5. Clique em **Jogar em português**. O menu da coletânea se abre, e é por lá que você escolhe o jogo ou filme.
+5. Clique em **Jogar em português**. Nas coletâneas, o menu se abre, e é por lá que você escolhe o jogo ou filme.
 
 **Já usa uma versão antiga do launcher?** Feche-a e instale a nova por cima. Suas configurações, as traduções
 aplicadas e as cópias de segurança continuam valendo.
 
 ### Como voltar ao inglês
 
-Com o jogo fechado, abra o menu **...** na página do título e escolha **Remover tradução**. Antes de aplicar a tradução,
-o launcher guarda uma cópia dos arquivos originais, e é ela que ele devolve. As cópias ficam em
-`%LOCALAPPDATA%\Kingdom PT-BR\dados` e continuam lá mesmo se você desinstalar o launcher.
+Com o jogo fechado, abra o menu **...** na página do título e escolha **Remover tradução**.
+
+- **Coletâneas:** antes de aplicar a tradução, o launcher guarda uma cópia dos arquivos originais, e é ela que ele
+  devolve. As cópias ficam em `%LOCALAPPDATA%\Kingdom PT-BR\dados` e continuam lá mesmo se você desinstalar o launcher.
+- **0.2 Birth by Sleep e Kingdom Hearts III:** a tradução é um arquivo a mais na pasta do jogo, e o launcher só o retira.
+  Os arquivos originais não são alterados.
 
 ## Perguntas frequentes
 
@@ -65,7 +69,8 @@ o launcher guarda uma cópia dos arquivos originais, e é ela que ele devolve. A
 Sim. A tradução funciona sobre a sua cópia do jogo. Este projeto não distribui o jogo nem os arquivos dele.
 
 **Funciona na versão da Epic Games?**
-Sim. Os arquivos do jogo são os mesmos nas duas lojas.
+Sim. O launcher procura os jogos nas duas lojas. Se algo não funcionar na sua cópia, avise nas
+[Issues](https://github.com/EliadeSantos/kingdom-ptbr/issues).
 
 **O Windows avisou que o aplicativo é desconhecido. O que é isso?**
 O aviso aparece porque o launcher ainda não tem assinatura digital, que é paga. Para instalar, clique em
@@ -86,9 +91,10 @@ Os personagens da Disney usam os nomes brasileiros (Pateta, Pato Donald, Malévo
 glossário único, para que a mesma coisa tenha o mesmo nome em todos os jogos. Alguns ficam no original de propósito,
 como Keyblade, Heartless e Nobody.
 
-**Quando sai o Kingdom Hearts III?**
-Os textos do jogo e do Re Mind já foram traduzidos e estão em revisão. Ainda faltam as imagens com texto e o suporte
-no launcher. Não há data marcada.
+**O Kingdom Hearts III está completo?**
+A história, o Re Mind, os menus, os tutoriais, o Gummifone e as imagens com texto estão traduzidos e revisados. Continuam
+em inglês as legendas das canções, as fotos dos tutoriais e os logos dos mundos. Ainda falta jogar tudo do começo ao
+fim, então pode aparecer algum texto que escapou. Ele precisa do launcher **0.1.5** ou mais novo.
 
 ## Encontrou um erro?
 
