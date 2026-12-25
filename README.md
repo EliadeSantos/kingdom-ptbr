@@ -7,7 +7,7 @@ e imagens com texto. São mais de 70 mil textos traduzidos, com os mesmos nomes 
 Quem instala tudo é o launcher **Kingdom PT-BR**: você escolhe o jogo, clica em **Instalar tradução** e joga. Também
 dá para voltar ao inglês pelo menu do título.
 
-**[⬇ Baixar o launcher (0.2.0)](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.2.0)** ·
+**[⬇ Baixar o launcher (0.2.1)](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.2.1)** ·
 [Versões da tradução](https://github.com/EliadeSantos/kingdom-ptbr/releases) ·
 [Relatar um erro](https://github.com/EliadeSantos/kingdom-ptbr/issues)
 
@@ -28,12 +28,12 @@ Na ordem de lançamento, que é a recomendada para quem joga pela primeira vez:
 | 7 | Dream Drop Distance HD | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
 | 8 | χ Back Cover (filme) | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar |
 | 9 | 0.2 Birth by Sleep – A fragmentary passage | HD 2.8 Final Chapter Prologue | v0.1 | 🎮 Traduzido e revisado · em teste no jogo |
-| 10 | Kingdom Hearts III + Re Mind | Kingdom Hearts III | v0.1 | 🧪 Traduzido e revisado · em teste no jogo |
+| 10 | Kingdom Hearts III + Re Mind | Kingdom Hearts III | v0.1 | 🎮 Traduzido e revisado · em teste no jogo |
 
 Também estão traduzidos o **Cinema** do primeiro Kingdom Hearts e os **menus de configurações** das duas coletâneas.
-Eles são instalados em **Ajustes → Também em português**.
+Eles vêm junto quando você instala um jogo ou filme da coletânea; o Cinema vem com o primeiro Kingdom Hearts.
 
-**O que quer dizer 🧪?** A tradução está completa e foi revisada, mas ainda não foi jogada do começo ao fim. Pode haver
+**O que querem dizer 🧪 e 🎮?** A tradução está completa e foi revisada, mas ainda não foi testada do começo ao fim (🎮: os testes já começaram). Pode haver
 um texto fora do lugar ou uma linha que não coube na caixa. Se você encontrar algo assim,
 [conte para a gente](https://github.com/EliadeSantos/kingdom-ptbr/issues).
 
@@ -42,20 +42,20 @@ um texto fora do lugar ou uma linha que não coube na caixa. Se você encontrar 
 **Antes de começar:** você precisa ter o jogo original no PC (**Steam** ou **Epic Games**), com o idioma em **inglês**.
 A tradução entra no lugar dos textos em inglês.
 
-1. Baixe o instalador na [página do launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.2.0)
+1. Baixe o instalador na [página do launcher](https://github.com/EliadeSantos/kingdom-ptbr/releases/tag/launcher-0.2.1)
    e abra o arquivo `.exe`. Ele instala só para o seu usuário, sem pedir administrador.
 2. O launcher procura os jogos na Steam e na Epic Games. Se o seu não aparecer, clique em **Indicar pasta** e escolha a
    pasta em que a coletânea ou o Kingdom Hearts III está instalado.
 3. Com o jogo fechado e a internet ligada, abra a página do título, clique em **Instalar tradução** e confirme. O
-   launcher baixa e instala de uma vez.
+   launcher baixa e instala de uma vez. Se tudo o que ele precisa já foi baixado, a internet não é necessária.
 4. Clique em **Jogar em português** (ou **Assistir em português**, nos filmes). Nas coletâneas, o menu se abre, e é por
-   lá que você escolhe o jogo ou filme.
+   lá que você escolhe o jogo ou filme. Se o botão não aparecer, abra o jogo pela Steam ou pela Epic Games.
 
 Quando sair uma versão nova de uma tradução sua, o launcher mostra o aviso **Nova tradução**: clique em **Atualizar tradução**. Ele
 também avisa quando houver uma versão nova dele mesmo: clique em **Atualizar launcher** e confirme. Ao terminar, ele abre
 de novo.
 
-**Já usa a 0.1.5 ou uma versão mais antiga do launcher?** Feche-a e instale a 0.2.0 por cima. Suas configurações, as traduções
+**Já usa a 0.1.5 ou uma versão mais antiga do launcher?** Feche-a e instale a 0.2.1 por cima. Suas configurações, as traduções
 aplicadas e as cópias de segurança continuam valendo.
 
 ### Como voltar ao inglês
