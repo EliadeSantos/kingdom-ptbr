@@ -22,7 +22,7 @@ Na ordem de lançamento, que é a recomendada para quem joga pela primeira vez:
 | 1 | Kingdom Hearts Final Mix | HD 1.5+2.5 ReMIX | v0.4 | ✅ Traduzido, revisado e jogado até o fim |
 | 2 | Re:Chain of Memories | HD 1.5+2.5 ReMIX | v0.3 | ✅ Traduzido, revisado e jogado até o fim |
 | 3 | 358/2 Days (filme) | HD 1.5+2.5 ReMIX | v0.3 | ✅ Traduzido, revisado e assistido até o fim |
-| 4 | Kingdom Hearts II Final Mix | HD 1.5+2.5 ReMIX | v0.5 | 🎮 Traduzido e revisado · em teste no jogo |
+| 4 | Kingdom Hearts II Final Mix | HD 1.5+2.5 ReMIX | v0.6 | ✅ Traduzido, revisado e jogado até o fim |
 | 5 | Birth by Sleep Final Mix | HD 1.5+2.5 ReMIX | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
 | 6 | Re:coded (filme) | HD 1.5+2.5 ReMIX | v0.3 | 🎮 Traduzido e revisado · em teste |
 | 7 | Dream Drop Distance HD | HD 2.8 Final Chapter Prologue | v0.1 | 🧪 Traduzido e revisado · falta testar no jogo |
